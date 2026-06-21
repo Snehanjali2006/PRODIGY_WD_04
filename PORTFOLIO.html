@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Snehanjali Portfolio</title>
+
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+
+body{
+
+background:#050816;
+color:white;
+
+}
+
+
+
+/* Animated Glow */
+
+body::before{
+
+content:"";
+position:fixed;
+width:400px;
+height:400px;
+background:#00eaff;
+filter:blur(150px);
+opacity:.3;
+top:10%;
+left:10%;
+z-index:-1;
+
+}
+
+
+body::after{
+
+content:"";
+position:fixed;
+width:400px;
+height:400px;
+background:#ff00c8;
+filter:blur(150px);
+opacity:.3;
+bottom:10%;
+right:10%;
+z-index:-1;
+
+}
+
+
+
+
+
+/* Navbar */
+
+
+header{
+
+position:fixed;
+top:0;
+width:100%;
+padding:20px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(10px);
+
+z-index:100;
+
+}
+
+
+
+.logo{
+
+font-size:30px;
+font-weight:bold;
+color:#00eaff;
+
+}
+
+
+
+nav a{
+
+text-decoration:none;
+color:white;
+margin:15px;
+
+}
+
+
+
+nav a:hover{
+
+color:#00eaff;
+
+}
+
+
+
+
+
+/* Home */
+
+
+.home{
+
+height:100vh;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:100px 10%;
+
+}
+
+
+
+.home h1{
+
+font-size:55px;
+
+}
+
+
+.home span{
+
+color:#00eaff;
+
+}
+
+
+
+.home h2{
+
+color:#ff00c8;
+margin:20px 0;
+
+}
+
+
+
+.home p{
+
+font-size:18px;
+line-height:1.7;
+
+}
+
+
+
+
+.btn{
+
+display:inline-block;
+
+margin-top:20px;
+
+padding:12px 30px;
+
+background:linear-gradient(45deg,#00eaff,#ff00c8);
+
+border-radius:30px;
+
+text-decoration:none;
+
+color:white;
+
+transition:.3s;
+
+}
+
+
+
+.btn:hover{
+
+transform:scale(1.1);
+
+}
+
+
+
+
+
+.profile img{
+
+width:320px;
+height:320px;
+
+border-radius:50%;
+
+border:6px solid #00eaff;
+
+box-shadow:0 0 40px #00eaff;
+
+}
+
+
+
+
+
+/* Sections */
+
+
+section{
+
+padding:90px 10%;
+
+}
+
+
+
+.title{
+
+text-align:center;
+
+font-size:40px;
+
+color:#00eaff;
+
+margin-bottom:40px;
+
+}
+
+
+
+
+
+/* About */
+
+
+.about{
+
+background:rgba(255,255,255,.08);
+
+border-radius:20px;
+
+}
+
+
+
+.about p{
+
+text-align:center;
+
+line-height:2;
+
+}
+
+
+
+
+
+/* Skills */
+
+
+.skills{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+
+
+.skill{
+
+width:180px;
+
+padding:25px;
+
+text-align:center;
+
+background:rgba(255,255,255,.1);
+
+border-radius:20px;
+
+transition:.4s;
+
+}
+
+
+
+.skill:hover{
+
+background:#00eaff;
+
+color:black;
+
+transform:translateY(-10px);
+
+}
+
+
+
+
+
+/* Projects */
+
+
+.projects{
+
+display:flex;
+
+justify-content:center;
+
+gap:25px;
+
+flex-wrap:wrap;
+
+}
+
+
+
+
+.card{
+
+width:300px;
+
+padding:30px;
+
+background:rgba(255,255,255,.1);
+
+border-radius:25px;
+
+transition:.4s;
+
+}
+
+
+
+.card:hover{
+
+transform:scale(1.05);
+
+box-shadow:0 0 30px #00eaff;
+
+}
+
+
+
+.card h3{
+
+color:#00eaff;
+
+margin-bottom:15px;
+
+}
+
+
+
+.card p{
+
+line-height:1.6;
+
+}
+
+
+
+
+
+/* Contact */
+
+
+.contact{
+
+text-align:center;
+
+}
+
+
+
+
+
+footer{
+
+padding:20px;
+
+text-align:center;
+
+background:black;
+
+}
+
+
+
+
+
+/* Mobile */
+
+@media(max-width:800px){
+
+
+.home{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+
+
+.home h1{
+
+font-size:35px;
+
+}
+
+
+
+.profile img{
+
+margin-top:40px;
+
+width:250px;
+
+height:250px;
+
+}
+
+
+
+nav{
+
+display:none;
+
+}
+
+
+}
+
+
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+
+<header>
+
+
+<div class="logo">
+
+Snehanjali
+
+</div>
+
+
+<nav>
+
+<a href="#home">Home</a>
+
+<a href="#about">About</a>
+
+<a href="#skills">Skills</a>
+
+<a href="#projects">Projects</a>
+
+<a href="#contact">Contact</a>
+
+
+</nav>
+
+
+</header>
+
+
+
+
+
+
+
+<section class="home" id="home">
+
+
+
+<div>
+
+
+<h1>
+
+Hi, I'm <span>Snehanjali</span>
+
+</h1>
+
+
+
+<h2>
+
+Web Developer | Cyber Security Enthusiast
+
+</h2>
+
+
+<p>
+
+I create modern websites, software projects and creative digital solutions.
+
+</p>
+
+
+
+<a href="#contact" class="btn">
+
+Contact Me
+
+</a>
+
+
+</div>
+
+
+
+
+
+<div class="profile">
+
+
+<img src="https://via.placeholder.com/320">
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="about" id="about">
+
+
+<h2 class="title">
+
+About Me
+
+</h2>
+
+
+<p>
+
+
+I am a Computer Science student passionate about
+
+Web Development, Python, Software Engineering and Cyber Security.
+
+
+<br><br>
+
+
+I love building creative projects and learning new technologies.
+
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section id="skills">
+
+
+<h2 class="title">
+
+Skills
+
+</h2>
+
+
+
+<div class="skills">
+
+
+<div class="skill">
+
+HTML
+
+</div>
+
+
+<div class="skill">
+
+CSS
+
+</div>
+
+
+<div class="skill">
+
+JavaScript
+
+</div>
+
+
+<div class="skill">
+
+Python
+
+</div>
+
+
+<div class="skill">
+
+SQL
+
+</div>
+
+
+<div class="skill">
+
+C Proframming
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<section id="projects">
+
+
+<h2 class="title">
+
+Projects
+
+</h2>
+
+
+
+<div class="projects">
+
+
+
+
+
+
+<div class="card">
+
+
+<h3>
+
+Stopwatch Web App
+
+</h3>
+
+
+<p>
+
+Responsive stopwatch application built using HTML, CSS and JavaScript with timer controls.
+
+</p>
+
+
+<a class="btn"
+
+href="https://github.com/Snehanjali2006/PRODIGY_WD_02"
+
+target="_blank">
+
+GitHub
+
+</a>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="card">
+
+
+<h3>
+
+Responsive Landing Page
+
+</h3>
+
+
+<p>
+
+Modern responsive landing page with animations and attractive user interface.
+
+</p>
+
+
+
+<a class="btn"
+
+href="https://github.com/Snehanjali2006/PRODIGY_WD_01"
+
+target="_blank">
+
+GitHub
+
+</a>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="card">
+
+
+<h3>
+
+Tic Tac Toe Game
+
+</h3>
+
+
+<p>
+
+Interactive JavaScript based game with responsive design.
+
+</p>
+
+
+
+<a class="btn"
+
+href="https://github.com/Snehanjali2006/PRODIGY_WD_03.git"
+
+target="_blank">
+
+GitHub
+
+</a>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="card">
+
+
+<h3>
+
+Portfolio Website
+
+</h3>
+
+
+<p>
+
+Personal portfolio website showcasing skills and projects.
+
+</p>
+
+
+
+<a class="btn"
+
+href="https://github.com/Snehanjali2006/PRODIGY_WD_04.git"
+
+target="_blank">
+
+GitHub
+
+</a>
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<section class="contact" id="contact">
+
+
+<h2 class="title">
+
+Contact
+
+</h2>
+
+
+<p>
+
+📧 snehanjalibaseshankar048@email.com
+
+</p>
+
+
+<p>
+
+🔗 Snehanjali2006| Snehanjali Baseshankar
+
+</p>
+
+
+
+</section>
+
+
+
+
+
+
+
+<footer>
+
+
+© 2026 Snehanjali Portfolio
+
+
+</footer>
+
+
+
+</body>
+
+</html>
